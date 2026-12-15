@@ -9,10 +9,10 @@ public class RRotateArrByOneP {
             System.out.println("array's length should be greater than 1");
             return;
         }
-        int temp = arr[arr.length - 1];
+        int temp;
 
         int temp2 = arr[0];
-        arr[0] = temp;
+        arr[0] = arr[arr.length - 1];
 
         for(int i = 0; i < arr.length - 1; i++){
 
